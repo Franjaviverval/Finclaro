@@ -1,5 +1,5 @@
 /* ==========================================================
- *  Finclaro · hoja de estilos de index.html (portada)
+ *  Finclavo · hoja de estilos de index.html (portada)
  *  Paleta tomada del logo: azul marino, naranja y crema.
  *  ========================================================== */
 
@@ -372,4 +372,42 @@ footer::before {
             animation-range: entry 0% entry 60%;
         }
     }
+}
+
+/* ---------- BOTONES DEL HERO ---------- */
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.buy-button {
+  padding: 16px 34px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+  background: transparent;
+  border: 2px solid var(--navy);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.buy-button:hover {
+  background: var(--navy);
+  color: var(--white);
+  transform: translateY(-3px);
+}
+
+.buy-button:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .hero-actions { flex-direction: column; }
+  .buy-button { width: 100%; }
 }
